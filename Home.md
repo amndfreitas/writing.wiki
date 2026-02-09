@@ -26,4 +26,9 @@ Welcome to the writing wiki!
 * Terra
 * Ar
 ---
+![133955992132546867](https://github.com/user-attachments/assets/e168c259-f778-4132-a466-e52b41655e45)
 
+---
+[Send me an e-mail](mailto:amnd.freitas@gmail.com)
+
+---
