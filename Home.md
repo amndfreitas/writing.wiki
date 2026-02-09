@@ -1,3 +1,8 @@
+# Índice
+1. [Cabeçalhos](#Cabeçalho1)
+2. [Subtítulo](####Subtítulo)
+3. [Tabela](|Nome|Descrição|)
+
 # Cabeçalho 1
 
 ## Cabeçalho 2
