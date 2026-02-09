@@ -1,7 +1,9 @@
 # Índice
 1. [Cabeçalhos](#Cabeçalho1)
 2. [Subtítulo](####Subtítulo)
-3. [Tabela](|Nome|Descrição|)
+3. [Tabela](#Welcome-to-the-writing-wiki)
+4. [Imagem](##Paisagem)
+5. [Envie-me um email](###contact-us)
 
 # Cabeçalho 1
 
@@ -11,7 +13,7 @@
 
 #### Subtítulo
 
-Welcome to the writing wiki!
+# Welcome to the writing wiki!
 
 
 | Nome | Descrição |
@@ -31,9 +33,12 @@ Welcome to the writing wiki!
 * Terra
 * Ar
 ---
+##Paisagem 
+
 ![133955992132546867](https://github.com/user-attachments/assets/e168c259-f778-4132-a466-e52b41655e45)
 
 ---
+### Contact us
 [Send me an e-mail](mailto:amnd.freitas@gmail.com)
 
 ---
