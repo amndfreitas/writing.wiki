@@ -1,36 +1,15 @@
-## 1. Introdução à Netflix
+# Índice
+1. [Introdução à Netflix](#introducao-a-netflix)
+2. [Primeiros Passos](#primeiros-passos)
+3. [Explorando Conteúdos](#explorando-conteudos)
+4. [Recursos de Visualização](#recursos-de-visualizacao)
+5. [Gerenciamento de Perfis](#gerenciamento-de-perfis)
 
-1.1 O que é 
-
-1.2 Como funciona 
-
-1.3 Dispositivos compatíveis
-
-## 2. Primeiros Passos
-
-2.1 Como criar sua conta 
-
-2.2 Escolhendo o plano ideal
-
-## 3. Explorando Conteúdos
-
-3.1 Como buscar filmes e séries 
-
-3.2 Minha Lista: Salvando para assistir depois
-
-## 4. Recursos de Visualização
-
-4.1 Configuração de legendas e áudio 
-
-4.2 Como baixar para assistir offline
-
-## 5. Gerenciamento de Perfis
-
-5.1 Criando perfis individuais
-
-5.2 Controle parental (Netflix Kids)
 
 ---
+# 1. Introdução à Netflix
+
+
 ### 1.1 O que é
 
 É um serviço  de streaming por assinatura que oferece uma vasta biblioteca de filmes, séries, documentários e animações, incluindo conteúdos originais, sem anúncios, para assistir online ou baixar em diversos dispositivos
@@ -109,6 +88,119 @@ Você pode assistir à Netflix videogames e aparelhos de realidade aumentada e r
 
 ---
 
+# 2. Primeiros Passos 
+
+
 ### 2.1 Como criar sua conta 
 
-Acesse [netflix.com/signup](https://www.google.com/search?q=netflix.com%2Fsignup&sca_esv=d4f2f2587599d6c9&rlz=1C1ONGR_pt-PTBR1166BR1166&biw=937&bih=902&sxsrf=ANbL-n4e53XhVk4_Z1BDoL_tHJfQCi9Wxw%3A1771095015877&ei=58OQabGkNaHc1sQPw5Xr0AY&oq=como+criar+conta+&gs_lp=Egxnd3Mtd2l6LXNlcnAiEWNvbW8gY3JpYXIgY29udGEgKgIIADIKEAAYgAQYFBiHAjIIEAAYgAQYsQMyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjlOVAAWLYtcAF4AZABAJgBkQGgAeAPqgEEMC4xOLgBA8gBAPgBAZgCE6ACohDCAgQQIxgnwgIKEAAYgAQYigUYQ8ICDhAuGIAEGLEDGMcBGNEDwgILEC4YgAQYxwEY0QPCAggQLhiABBixA8ICChAjGJ4GGPAFGCfCAg0QABiABBiKBRhDGLEDwgILEAAYgAQYigUYkgPCAgsQABiABBixAxjJA8ICDhAAGIAEGIoFGLEDGIMBmAMAkgcEMS4xOKAHhn2yBwQwLjE4uAefEMIHBjAuMTUuNMgHNYAIAQ&sclient=gws-wiz-serp&ved=2ahUKEwjPxt2O1tmSAxV_ppUCHSNXHY8QgK4QegYIAQgAEAQ) (ou baixe o app), insira seu e-mail e crie uma senha. Escolha um dos planos (Básico, Padrão ou Premium), defina a forma de pagamento (cartão de crédito/débito ou cartão pré-pago) e confirme para iniciar sua assinatura, permitindo assistir imediatamente em diversos dispositivos.
+Acesse netflix.com (ou baixe o app), insira seu e-mail e crie uma senha. Escolha um dos planos (Básico, Padrão ou Premium), defina a forma de pagamento (cartão de crédito/débito ou cartão pré-pago) e confirme para iniciar sua assinatura, permitindo assistir imediatamente em diversos dispositivos.
+
+### 2.2 Escolhendo o plano ideal
+
+Para escolher o plano ideal da Netflix, considere o número de pessoas assistindo simultaneamente, a qualidade de imagem desejada (HD ou 4K) e se aceita anúncios. O plano Padrão com Anúncios é o mais econômico, o Padrão oferece bom custo-benefício (1080p), e o Premium é ideal para 4K e famílias. 
+Principais Planos Netflix
+
+---
+# 3. Explorando Conteúdos
+
+### 3.1 Como buscar filmes e séries 
+
+Utilize o ícone de lupa (buscar) no aplicativo ou site e digite o título, gênero, ator ou diretor ou idioma.
+
+| Buscar | Exemplos de termos de busca |
+---|---
+| Gêneros | Drama, romance, ficção científica |
+| Nomes | Steven Spilberg, Sean Penn |
+| Título da série ou filme | Lost, Crepúsculo |
+| Idioma original | Filme em francês, Série em alemão |
+
+### 3.2 Minha Lista: Salvando para assistir depois
+
+Para salvar filmes e séries na sua lista da Netflix, localize o título desejado e clique ou toque no ícone de "+" (Adicionar à Minha Lista) na página de detalhes do conteúdo. Essa opção está disponível em navegadores, TVs e aplicativos móveis (Android/iOS), permitindo acesso fácil a conteúdos salvos posteriormente. 
+
+---
+
+# 4. Recursos de Visualização
+
+### 4.1 Configuração de legendas e áudio 
+
+Para configurar legendas e áudio na Netflix, inicie um vídeo, pause-o e selecione o ícone de Áudio e Legendas (ou "Configurações") para ajustar o idioma, ativar audiodescrição ou mudar o estilo da legenda.
+
+### 4.2 Como baixar para assistir offline
+
+Encontrar uma série ou filme
+Encontre uma série ou filme e procure o ícone Downloads ou filtre apenas os títulos disponíveis para download.
+
+> Observação: nem todas as séries e filmes estão disponíveis para download.
+
+Abra o aplicativo Netflix.
+
+Navegue por todas as séries e filmes disponíveis para download:
+
+Em aparelhos iPhone, iPad, Android ou Fire: toque em Downloads > Veja o que você pode baixar
+
+Chromebook: clique em Downloads > Encontre mais títulos para baixar
+
+Selecione uma série ou filme para baixar no seu aparelho.
+
+Para filmes, selecione Baixar.
+
+Para séries, selecione o botão de download ao lado de um episódio ou toque no botão Baixar temporada para baixar todos os episódios de uma temporada.
+
+Para economizar o plano de dados do celular, recomendamos fazer os downloads quando estiver conectado a uma rede Wi-Fi.
+Se você cancelar a conta, os títulos baixados serão excluídos do aparelho. Se você reiniciar sua assinatura, será necessário baixá-los novamente.
+
+---
+
+# 5. Gerenciamento de Perfis
+
+### 5.1 Criando perfis individuais
+
+**1.**  Acesse a seção Gerenciar perfis no seu aparelho:
+
+- Na TV ou aparelho de streaming: acesse a tela de seleção de perfil e escolha Adicionar perfil+.
+
+- No navegador: acesse a página Gerenciar perfis
+
+- No iPhone, iPad ou celular/tablet Android:
+
+     I - Abra o aplicativo Netflix.
+
+     II - No canto inferior direito, toque em Minha Netflix.
+
+     III - No canto superior direito, toque no ícone Menu.
+
+     IV - Toque em Gerenciar perfis.
+
+**2.** Selecione Adicionar perfil.
+
+**3.** Escolha o nome do perfil.
+
+**4.** Para usar a experiência Netflix Infantil, selecione Infantil.
+
+**5.** Selecione Continuar ou Salvar. O novo perfil vai aparecer na lista de perfis da sua conta.
+
+> Observação: alguns recursos de perfis não estão disponíveis em perfis Infantis.
+
+### 5.2 Controle parental (Netflix Kids)
+
+Para escolher os tipos de séries, filmes e jogos que as crianças podem curtir na Netflix, você pode gerenciar os perfis individualmente ou criar um perfil com a experiência Netflix Infantil.
+Quando você escolhe uma classificação etária para um perfil, ele só exibe séries, filmes e jogos que estejam dentro dela. Também é possível bloquear filmes ou séries específicos em perfis individuais.
+Como definir a classificação etária para um perfil:
+
+Observação: alterações na Classificação etária de um perfil infantil devem ser feitas em um navegador.
+1. Em um navegador, acesse a página ```Conta```.
+
+2. Selecione ```Perfis```.
+
+3. Selecione ```Ajustar controles parentais``` e escolha um perfil.
+
+4. Confirme sua identidade digitando um código enviado para seu email ou telefone, ou inserindo a senha da sua conta Netflix.
+
+5. Defina a classificação etária desejada.
+
+6. Escolha Salvar.
+
+> Observação: as configurações de classificação etária aplicáveis aos jogos são as mesmas definidas para filmes e séries.
+
+Os perfis com classificação etária definida só mostram títulos que correspondem à configuração selecionada.
