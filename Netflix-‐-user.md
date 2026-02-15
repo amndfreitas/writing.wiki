@@ -41,7 +41,7 @@ Várias TVs, aparelhos de streaming para TV e reprodutores de mídia já vêm co
 
 - [Roku TV/Stick](https://github.com/amndfreitas/writing/wiki/Roku-TV)
 
-- [Samsung](https://help.netflix.com/pt/node/23876)
+- [Samsung](https://github.com/amndfreitas/writing/wiki/Samsung)
 
 
 Observação: A Netflix pode não estar mais disponível em algumas TVs e aparelhos de streaming fabricados antes de 2015.
