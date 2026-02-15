@@ -64,7 +64,7 @@ Observação:Se tiver problemas para assistir, veja se seu computador e navegado
 
 Você pode assistir à Netflix videogames e aparelhos de realidade aumentada e realidade virtual a seguir. Para começar, clique nos links abaixo para saber como baixar a Netflix no seu videogame.
 
-- [Videogames Sony PlayStation](https://help.netflix.com/pt/node/23888)
+- [Videogames Sony PlayStation](https://github.com/amndfreitas/writing/wiki/Playstation)
 - [Videogames Microsoft Xbox](https://help.netflix.com/pt/node/23889)
 - [Apple Vision Pro](https://help.netflix.com/pt/node/134000)
 - [Headsets Meta Quest](https://help.netflix.com/pt/node/110502)
