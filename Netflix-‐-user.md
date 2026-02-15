@@ -31,7 +31,7 @@ Várias TVs, aparelhos de streaming para TV e reprodutores de mídia já vêm co
 
 - [Amazon Fire TV/Stick](https://github.com/amndfreitas/writing/wiki/Amazon-fire-tv)
 
-- [Apple TV](https://help.netflix.com/pt/node/23887)
+- [Apple TV](https://github.com/amndfreitas/writing/wiki/Apple-TV)
 
 - [Chromecast](https://help.netflix.com/pt/node/23924)
 
