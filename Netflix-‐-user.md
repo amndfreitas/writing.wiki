@@ -29,7 +29,7 @@ Você pode assistir à Netflix em qualquer smart TV, smartphone, tablet, aparelh
 
 Várias TVs, aparelhos de streaming para TV e reprodutores de mídia já vêm com o aplicativo Netflix. Para começar, clique nos links abaixo para saber como baixar a Netflix no seu aparelho.
 
-- [Amazon Fire TV/Stick](https://help.netflix.com/pt/node/23934)
+- [Amazon Fire TV/Stick](https://github.com/amndfreitas/writing/wiki/Amazon-fire-tv)
 
 - [Apple TV](https://help.netflix.com/pt/node/23887)
 
