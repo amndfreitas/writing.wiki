@@ -35,8 +35,6 @@ Várias TVs, aparelhos de streaming para TV e reprodutores de mídia já vêm co
 
 - [Chromecast](https://github.com/amndfreitas/writing/wiki/Chromecast)
 
-- [Hisense](https://help.netflix.com/pt/node/23904)
-
 - [LG](https://help.netflix.com/pt/node/23879)
 
 - [Panasonic](https://help.netflix.com/pt/node/23877)
@@ -47,15 +45,6 @@ Várias TVs, aparelhos de streaming para TV e reprodutores de mídia já vêm co
 
 - [Samsung](https://help.netflix.com/pt/node/23876)
 
-- [Sharp](https://help.netflix.com/pt/node/23882)
-
-- [Sony](https://help.netflix.com/pt/node/23878)
-
-- [TCL](https://help.netflix.com/pt/node/23928)
-
-- [Vestel](https://help.netflix.com/pt/node/23918)
-
-- [Vizio](https://help.netflix.com/pt/node/23881)
 
 Observação: A Netflix pode não estar mais disponível em algumas TVs e aparelhos de streaming fabricados antes de 2015.
 
