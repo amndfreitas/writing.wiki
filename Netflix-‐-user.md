@@ -1,9 +1,9 @@
 # Índice
-1. [Introdução à Netflix](#introducao-a-netflix)
-2. [Primeiros Passos](#primeiros-passos)
-3. [Explorando Conteúdos](#explorando-conteudos)
-4. [Recursos de Visualização](#recursos-de-visualizacao)
-5. [Gerenciamento de Perfis](#gerenciamento-de-perfis)
+1. [Introdução à Netflix](#1-introducao-a-netflix)
+2. [Primeiros Passos](#2-primeiros-passos)
+3. [Explorando Conteúdos](#3-explorando-conteudos)
+4. [Recursos de Visualização](#4-recursos-de-visualizacao)
+5. [Gerenciamento de Perfis](#5-gerenciamento-de-perfis)
 
 
 ---
@@ -94,7 +94,7 @@ Você pode assistir à Netflix videogames e aparelhos de realidade aumentada e r
 ### 2.1 Como criar sua conta 
 
 Acesse netflix.com (ou baixe o app), insira seu e-mail e crie uma senha. Escolha um dos planos (Básico, Padrão ou Premium), defina a forma de pagamento (cartão de crédito/débito ou cartão pré-pago) e confirme para iniciar sua assinatura, permitindo assistir imediatamente em diversos dispositivos.
-![alt](https://raw.githubusercontent.com/amndfreitas/writing/refs/heads/main/tela%20criar%20conta.png)
+![Criar conta](https://github.com/amndfreitas/writing/blob/main/tela%20criar%20conta%20(1).png)
 
 ### 2.2 Escolhendo o plano ideal
 
@@ -115,10 +115,13 @@ Utilize o ícone de lupa (buscar) no aplicativo ou site e digite o título, gên
 | Título da série ou filme | Lost, Crepúsculo |
 | Idioma original | Filme em francês, Série em alemão |
 
+![Tela buscar](https://github.com/amndfreitas/writing/blob/main/tela%20buscar.png)
+
 ### 3.2 Minha Lista: Salvando para assistir depois
 
 Para salvar filmes e séries na sua lista da Netflix, localize o título desejado e clique ou toque no ícone de "+" (Adicionar à Minha Lista) na página de detalhes do conteúdo. Essa opção está disponível em navegadores, TVs e aplicativos móveis (Android/iOS), permitindo acesso fácil a conteúdos salvos posteriormente. 
 
+![Minha lista](https://github.com/amndfreitas/writing/blob/main/tela%20minha%20lista.png)
 ---
 
 # 4. Recursos de Visualização
@@ -151,6 +154,7 @@ Para séries, selecione o botão de download ao lado de um episódio ou toque no
 Para economizar o plano de dados do celular, recomendamos fazer os downloads quando estiver conectado a uma rede Wi-Fi.
 Se você cancelar a conta, os títulos baixados serão excluídos do aparelho. Se você reiniciar sua assinatura, será necessário baixá-los novamente.
 
+![alt](https://github.com/amndfreitas/writing/blob/main/tela%20baixar.png)
 ---
 
 # 5. Gerenciamento de Perfis
@@ -183,6 +187,8 @@ Se você cancelar a conta, os títulos baixados serão excluídos do aparelho. S
 
 > Observação: alguns recursos de perfis não estão disponíveis em perfis Infantis.
 
+![Criar perfil](https://github.com/amndfreitas/writing/blob/main/tela%20criar%20perfil.png)
+
 ### 5.2 Controle parental (Netflix Kids)
 
 Para escolher os tipos de séries, filmes e jogos que as crianças podem curtir na Netflix, você pode gerenciar os perfis individualmente ou criar um perfil com a experiência Netflix Infantil.
@@ -190,7 +196,7 @@ Quando você escolhe uma classificação etária para um perfil, ele só exibe s
 Como definir a classificação etária para um perfil:
 
 Observação: alterações na Classificação etária de um perfil infantil devem ser feitas em um navegador.
-1. Em um navegador, acesse a página ```Conta```.
+1. Em um **navegador**, acesse a página ```Conta```.
 
 2. Selecione ```Perfis```.
 
@@ -205,3 +211,5 @@ Observação: alterações na Classificação etária de um perfil infantil deve
 > Observação: as configurações de classificação etária aplicáveis aos jogos são as mesmas definidas para filmes e séries.
 
 Os perfis com classificação etária definida só mostram títulos que correspondem à configuração selecionada.
+
+![Controle parental](https://github.com/amndfreitas/writing/blob/main/tela%20controle%20parental.png)
