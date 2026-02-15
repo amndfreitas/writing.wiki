@@ -53,12 +53,10 @@ Você pode assistir à Netflix em qualquer celular ou tablet compatível. Para c
 
 - [Celular ou tablet Android](https://github.com/amndfreitas/writing/wiki/Android)
 - [iPhone ou iPad](https://github.com/amndfreitas/writing/wiki/IOS)
-- [Tablet Amazon Fire](https://help.netflix.com/pt/node/23932)
-- [Tablet Windows](https://help.netflix.com/node/23931)
 
 **1.3.4 Computadores**
 
-Você pode assistir à Netflix em computadores Mac, Windows ou Chromebook. Para começar, acesse netflix.com em [um navegador compatível](https://help.netflix.com/pt/node/30081) ou baixe o aplicativo Netflix para Windows
+Você pode assistir à Netflix em computadores Mac, Windows ou Chromebook. Para começar, acesse netflix.com em um navegador compatível ou baixe o aplicativo Netflix para Windows
 
 Observação:Se tiver problemas para assistir, veja se seu computador e navegador atendem aos seguintes requisitos de sistema(https://help.netflix.com/pt/node/30081).
 
