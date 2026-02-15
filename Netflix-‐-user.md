@@ -52,7 +52,7 @@ Observação: A Netflix pode não estar mais disponível em algumas TVs e aparel
 Você pode assistir à Netflix em qualquer celular ou tablet compatível. Para começar, clique nos links abaixo para ver os requisitos específicos e saber como baixar a Netflix no seu aparelho.
 
 - [Celular ou tablet Android](https://github.com/amndfreitas/writing/wiki/Android)
-- [iPhone ou iPad](https://help.netflix.com/pt/node/23927)
+- [iPhone ou iPad](https://github.com/amndfreitas/writing/wiki/IOS)
 - [Tablet Amazon Fire](https://help.netflix.com/pt/node/23932)
 - [Tablet Windows](https://help.netflix.com/node/23931)
 
