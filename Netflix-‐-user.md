@@ -7,16 +7,19 @@
 
 
 ---
+![Logo](https://github.com/amndfreitas/writing/blob/main/netflix-logo-1-1-removebg-preview.png)
+
+
 # 1. Introdução à Netflix
 
 
 ### 1.1 O que é
 
-É um serviço  de streaming por assinatura que oferece uma vasta biblioteca de filmes, séries, documentários e animações, incluindo conteúdos originais, sem anúncios, para assistir online ou baixar em diversos dispositivos
+É um serviço  de streaming por assinatura que oferece uma vasta biblioteca de filmes, séries, documentários e animações, incluindo conteúdos originais, com diferentes planos de pagamento, para assistir online ou baixar em diversos dispositivos pra assistir quando stiver offline.
 
 ### 1.2 Como funciona
 
- Os usuários pagam uma mensalidade para acessar um catálogo ilimitado, que inclui produções originais e licenciadas. Os vídeos são transmitidos pela internet. A plataforma ajusta a resolução (SD, HD, 4K) automaticamente com base na velocidade da sua conexão.  É possível baixar conteúdos selecionados no aplicativo para assistir sem internet. A conta é destinada ao uso doméstico (mesma residência), sendo necessário definir uma "Residência Netflix" para o acesso, com opções de assinantes extras fora dela. 
+ Os usuários pagam uma mensalidade para acessar um catálogo ilimitado, que inclui produções originais e licenciadas. Os vídeos são transmitidos pela internet. A plataforma ajusta a resolução (SD, HD, 4K) automaticamente com base na velocidade da sua conexão  de acordo com o seu plano de pagamento.  É possível baixar conteúdos selecionados no aplicativo para assistir sem internet. A conta é destinada ao uso doméstico (mesma residência), sendo necessário definir uma "Residência Netflix" para o acesso, com opções de assinantes extras fora dela.
 
 ### 1.3 Dispositivos compatíveis
 
@@ -54,9 +57,8 @@ Várias TVs, aparelhos de streaming para TV e reprodutores de mídia já vêm co
 
 - [Vizio](https://help.netflix.com/pt/node/23881)
 
-Observação:A Netflix pode não estar mais disponível em algumas TVs e aparelhos de streaming fabricados antes de 2015.
+Observação: A Netflix pode não estar mais disponível em algumas TVs e aparelhos de streaming fabricados antes de 2015.
 
-Não encontrou o seu aparelho? [Busque o nome ou o fabricante do seu aparelho](https://help.netflix.com/) na Central de Ajuda para obter mais informações. Para saber mais sobre a compatibilidade do aparelho, [fale conosco](https://help.netflix.com/contactus) ou com a empresa fabricante.
 
 **1.3.2 Celulares e tablets**
 
@@ -69,9 +71,9 @@ Você pode assistir à Netflix em qualquer celular ou tablet compatível. Para c
 
 **1.3.4 Computadores**
 
-Você pode assistir à Netflix em computadores Mac, Windows ou Chromebook. Para começar, acesse netflix.com em [um navegador compatível](https://help.netflix.com/pt/node/30081) ou baixe o [aplicativo Netflix para Windows](https://help.netflix.com/node/23931).
+Você pode assistir à Netflix em computadores Mac, Windows ou Chromebook. Para começar, acesse netflix.com em [um navegador compatível](https://help.netflix.com/pt/node/30081) ou baixe o aplicativo Netflix para Windows
 
-Observação:Se tiver problemas para assistir, veja se seu computador e navegador atendem aos seguintes [requisitos de sistema](https://help.netflix.com/pt/node/30081).
+Observação:Se tiver problemas para assistir, veja se seu computador e navegador atendem aos seguintes requisitos de sistema(https://help.netflix.com/pt/node/30081).
 
 **1.3.5 Decodificadores**
 
