@@ -39,7 +39,7 @@ Várias TVs, aparelhos de streaming para TV e reprodutores de mídia já vêm co
 
 - [Philips](https://github.com/amndfreitas/writing/wiki/Philips)
 
-- [Roku TV/Stick](https://help.netflix.com/pt/node/23886)
+- [Roku TV/Stick](https://github.com/amndfreitas/writing/wiki/Roku-TV)
 
 - [Samsung](https://help.netflix.com/pt/node/23876)
 
