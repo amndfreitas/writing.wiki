@@ -66,7 +66,7 @@ Você pode assistir à Netflix videogames e aparelhos de realidade aumentada e r
 
 - [Videogames Sony PlayStation](https://github.com/amndfreitas/writing/wiki/Playstation)
 - [Videogames Microsoft Xbox](https://github.com/amndfreitas/writing/wiki/Xbox)
-- [Apple Vision Pro](https://help.netflix.com/pt/node/134000)
+- [Apple Vision Pro](https://github.com/amndfreitas/writing/wiki/Apple-Vision-Pro)
 - [Headsets Meta Quest](https://help.netflix.com/pt/node/110502)
 
 ---
