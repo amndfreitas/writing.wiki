@@ -94,7 +94,7 @@ Você pode assistir à Netflix videogames e aparelhos de realidade aumentada e r
 ### 2.1 Como criar sua conta 
 
 Acesse netflix.com (ou baixe o app), insira seu e-mail e crie uma senha. Escolha um dos planos (Básico, Padrão ou Premium), defina a forma de pagamento (cartão de crédito/débito ou cartão pré-pago) e confirme para iniciar sua assinatura, permitindo assistir imediatamente em diversos dispositivos.
-![alt](url)
+![alt](https://raw.githubusercontent.com/amndfreitas/writing/refs/heads/main/tela%20criar%20conta.png)
 
 ### 2.2 Escolhendo o plano ideal
 
