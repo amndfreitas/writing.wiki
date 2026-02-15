@@ -35,9 +35,7 @@ Várias TVs, aparelhos de streaming para TV e reprodutores de mídia já vêm co
 
 - [Chromecast](https://github.com/amndfreitas/writing/wiki/Chromecast)
 
-- [LG](https://help.netflix.com/pt/node/23879)
-
-- [Panasonic](https://help.netflix.com/pt/node/23877)
+- [LG](https://github.com/amndfreitas/writing/wiki/LG)
 
 - [Philips](https://help.netflix.com/pt/node/23880)
 
