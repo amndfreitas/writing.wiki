@@ -33,7 +33,7 @@ Várias TVs, aparelhos de streaming para TV e reprodutores de mídia já vêm co
 
 - [Apple TV](https://github.com/amndfreitas/writing/wiki/Apple-TV)
 
-- [Chromecast](https://help.netflix.com/pt/node/23924)
+- [Chromecast](https://github.com/amndfreitas/writing/wiki/Chromecast)
 
 - [Hisense](https://help.netflix.com/pt/node/23904)
 
