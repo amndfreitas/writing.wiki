@@ -4,9 +4,7 @@ Para assistir a séries e filmes da Netflix em uma Roku, primeiro [crie uma cont
 
   *Acesse **Loja de Canais** e depois **Filmes e TV**.
 
-  *Selecione **Netflix**, **Adicionar canal** e depois **vá para o canal**.
-
-     (Para obter mais ajuda, acesse o suporte da Roku.)
+  *Selecione **Netflix**, **Adicionar canal** e depois **vá para o canal**. (Para obter mais ajuda, acesse o suporte da Roku.)
 
 2. Selecione Sim na tela **Você é assinante da Netflix?** .
 
