@@ -58,7 +58,7 @@ Você pode assistir à Netflix em qualquer celular ou tablet compatível. Para c
 
 Você pode assistir à Netflix em computadores Mac, Windows ou Chromebook. Para começar, acesse netflix.com em um navegador compatível ou baixe o aplicativo Netflix para Windows
 
-Observação:Se tiver problemas para assistir, veja se seu computador e navegador atendem aos seguintes requisitos de sistema(https://github.com/amndfreitas/writing/wiki/Requisitos-de-sistema).
+Observação:Se tiver problemas para assistir, veja se seu computador e navegador atendem aos seguintes [requisitos de sistema](https://github.com/amndfreitas/writing/wiki/Requisitos-de-sistema).
 
 **1.3.5 Decodificadores**
 
