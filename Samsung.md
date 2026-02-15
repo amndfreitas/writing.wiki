@@ -16,6 +16,6 @@ O aparelho agora está conectado à sua conta Netflix.
 
 Para reiniciar ou acessar sua conta com um email diferente em algum momento durante este processo, insira a seguinte sequência usando as setas direcionais no controle:
 
-  ***Cima, cima, baixo, baixo, esquerda, direita, esquerda, direita, cima, cima, cima, cima**
+  1. **Cima, cima, baixo, baixo, esquerda, direita, esquerda, direita, cima, cima, cima, cima**
 
-  *Selecione **Sair**, **Reiniciar** ou **Desativar**.
+  2. Selecione **Sair**, **Reiniciar** ou **Desativar**.
