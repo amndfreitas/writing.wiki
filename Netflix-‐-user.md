@@ -60,11 +60,7 @@ Você pode assistir à Netflix em computadores Mac, Windows ou Chromebook. Para 
 
 Observação:Se tiver problemas para assistir, veja se seu computador e navegador atendem aos seguintes [requisitos de sistema](https://github.com/amndfreitas/writing/wiki/Requisitos-de-sistema).
 
-**1.3.5 Decodificadores**
-
-Vários provedores de Internet, TV a cabo e TV paga incluem o aplicativo da Netflix nos aparelhos que fabricam. Para começar, [busque o nome do seu provedor](https://help.netflix.com/search?q=) na Central de Ajuda para verificar se a Netflix está disponível no seu aparelho. Para saber mais sobre a compatibilidade do aparelho, [fale conosco](https://help.netflix.com/contactus) ou com a empresa fornecedora.
-
-**1.3.6 Videogames e aparelhos de realidade virtual e realidade aumentada**
+**1.3.5 Videogames e aparelhos de realidade virtual e realidade aumentada**
 
 Você pode assistir à Netflix videogames e aparelhos de realidade aumentada e realidade virtual a seguir. Para começar, clique nos links abaixo para saber como baixar a Netflix no seu videogame.
 
