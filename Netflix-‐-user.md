@@ -12,13 +12,14 @@
 # 1. Introdução à Netflix
 
 ### 1.1 O que é
-É um serviço de streaming por assinatura que oferece uma vasta biblioteca de filmes, séries, documentários e animações, incluindo conteúdos originais, com diferentes planos de pagamento, para assistir online ou baixar em diversos dispositivos para assistir quando estiver offline.
+É um serviço de streaming por assinatura que oferece uma vasta biblioteca de filmes, séries, documentários e animações, incluindo conteúdos originais, com diferentes planos de pagamento, para assistir online ou baixar em diversos dispositivos pra assistir quando estiver offline.
 
 ### 1.2 Como funciona
-Os usuários pagam uma mensalidade para acessar um catálogo ilimitado. A plataforma ajusta a resolução (SD, HD, 4K) automaticamente com base na velocidade da sua conexão e no seu plano. É possível baixar conteúdos no aplicativo. A conta é destinada ao uso doméstico (mesma residência).
+ Os usuários pagam uma mensalidade para acessar um catálogo ilimitado, que inclui produções originais e licenciadas. Os vídeos são transmitidos pela internet. A plataforma ajusta a resolução (SD, HD, 4K) automaticamente com base na velocidade da sua conexão  de acordo com o seu plano de pagamento.  É possível baixar conteúdos selecionados no aplicativo para assistir sem internet. A conta é destinada ao uso doméstico (mesma residência), sendo necessário definir uma "Residência Netflix" para o acesso, com opções de assinantes extras fora dela.
 
 ### 1.3 Dispositivos compatíveis
-Você pode assistir em smart TVs, smartphones, tablets ou no computador em [netflix.com](https://www.netflix.com/).
+Você pode assistir à Netflix em: smart TV, smartphone, tablet, aparelho de streaming ou videogame, desde que seja compatível com a plataforma, que tenha conexão com a Internet e ofereça o aplicativo Netflix, ou no computador, em [netflix.com](https://www.netflix.com/).
+Veja abaixo os aparelhos compatíveis e como instalar.
 
 **1.3.1 TVs e aparelhos de streaming para TV**
 - [Amazon Fire TV/Stick](#amazon-fire-tv)
@@ -46,15 +47,20 @@ Acesse pelo navegador ou app para Windows. Veja os [Requisitos de sistema](#requ
 # 2. Primeiros Passos 
 
 ### 2.1 Como criar sua conta 
-Acesse o site, insira seu e-mail e crie uma senha. Escolha seu plano e forma de pagamento.
-![Criar conta](https://raw.githubusercontent.com/amndfreitas/writing/main/tela%20criar%20conta%20(1).png)
+Acesse netflix.com (ou baixe o app), insira seu e-mail e crie uma senha. Escolha um dos planos (Básico, Padrão ou Premium), defina a forma de pagamento (cartão de crédito/débito ou cartão pré-pago) e confirme para iniciar sua assinatura, permitindo assistir imediatamente em diversos dispositivos.
+![Criar conta](https://github.com/amndfreitas/writing/blob/main/tela%20criar%20conta%20(1).png)
+
 
 ### 2.2 Escolhendo o plano ideal
-| Plano | Qualidade | Telas |
-|---|---|---|
-| Padrão com anúncios | 1080p | 2 |
-| Padrão | 1080p | 2 |
-| Premium | 4K + HDR | 4 |
+Para escolher o plano ideal da Netflix, considere o número de pessoas assistindo simultaneamente, a qualidade de imagem desejada (HD ou 4K) e se aceita anúncios. O plano Padrão com Anúncios é o mais econômico, o Padrão oferece bom custo-benefício (1080p), e o Premium é ideal para 4K e famílias. 
+
+| Plano | Qualidade | Telas | Valor mensal
+|---|---|---|---|
+| Padrão com anúncios | 1080p | 2 | R$ 20,90
+| Padrão | 1080p | 2 | R$ 44.90
+| Premium | 4K + HDR | 4 | R$ 59,90
+
+(Valores atualizados em Fevereiro/2026)
 
 ![Escolher planos](https://raw.githubusercontent.com/amndfreitas/writing/main/tela%20escolher%20planos.png)
 
@@ -63,29 +69,56 @@ Acesse o site, insira seu e-mail e crie uma senha. Escolha seu plano e forma de 
 # 3. Explorando Conteúdos
 
 ### 3.1 Como buscar filmes e séries 
-Utilize o ícone de lupa e digite o termo desejado.
+Utilize o ícone de lupa (buscar) no aplicativo ou site e digite o título, gênero, ator ou diretor ou idioma.
 
-| Categoria | Exemplos de termos de busca |
-|---|---|
+| Buscar | Exemplos de termos de busca |
+---|---
 | Gêneros | Drama, romance, ficção científica |
-| Nomes | Steven Spielberg, Sean Penn |
-| Títulos | Lost, Crepúsculo |
-| Idioma | Filme em francês, Série em alemão |
+| Nomes | Steven Spilberg, Sean Penn |
+| Título da série ou filme | Lost, Crepúsculo |
+| Idioma original | Filme em francês, Série em alemão |
 
-![Tela buscar](https://raw.githubusercontent.com/amndfreitas/writing/main/tela%20buscar.png)
+![Tela buscar](https://github.com/amndfreitas/writing/blob/main/tela%20buscar.png)
+
+
+### 3.2 Minha Lista: Salvando para assistir depois
+
+Para salvar filmes e séries na sua lista da Netflix, localize o título desejado e clique ou toque no ícone de "+" (Adicionar à Minha Lista) na página de detalhes do conteúdo. Essa opção está disponível em navegadores, TVs e aplicativos móveis (Android/iOS), permitindo acesso fácil a conteúdos salvos posteriormente. 
+
+![Minha lista](https://github.com/amndfreitas/writing/blob/main/tela%20minha%20lista.png)
+
 
 ---
 
 # 4. Recursos de Visualização
 
 ### 4.1 Configuração de legendas e áudio 
-Inicie um vídeo, pause-o e selecione o ícone de **Áudio e Legendas** para ajustar o idioma ou estilo.
+Para configurar legendas e áudio na Netflix, inicie um vídeo, pause-o e selecione o ícone de Áudio e Legendas (ou "Configurações") para ajustar o idioma, ativar audiodescrição ou mudar o estilo da legenda.
 
 ### 4.2 Como baixar para assistir offline
-No app, procure o ícone de **Download** (seta para baixo) no título desejado.
-> **Observação:** Nem todos os títulos estão disponíveis para download.
+Encontrar uma série ou filme
+Encontre uma série ou filme e procure o ícone Downloads ou filtre apenas os títulos disponíveis para download.
 
-![Baixar](https://raw.githubusercontent.com/amndfreitas/writing/main/tela%20baixar.png)
+> Observação: nem todas as séries e filmes estão disponíveis para download.
+
+Abra o aplicativo Netflix.
+
+Navegue por todas as séries e filmes disponíveis para download:
+
+Em aparelhos iPhone, iPad, Android ou Fire: toque em Downloads > Veja o que você pode baixar
+
+Chromebook: clique em Downloads > Encontre mais títulos para baixar
+
+Selecione uma série ou filme para baixar no seu aparelho.
+
+Para filmes, selecione Baixar.
+
+Para séries, selecione o botão de download ao lado de um episódio ou toque no botão Baixar temporada para baixar todos os episódios de uma temporada.
+
+Para economizar o plano de dados do celular, recomendamos fazer os downloads quando estiver conectado a uma rede Wi-Fi.
+Se você cancelar a conta, os títulos baixados serão excluídos do aparelho. Se você reiniciar sua assinatura, será necessário baixá-los novamente.
+
+![alt](https://github.com/amndfreitas/writing/blob/main/tela%20baixar.png)
 
 ---
 
