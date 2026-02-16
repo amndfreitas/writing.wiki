@@ -15,7 +15,7 @@
 
 ### 1.1 O que é
 
-É um serviço  de streaming por assinatura que oferece uma vasta biblioteca de filmes, séries, documentários e animações, incluindo conteúdos originais, com diferentes planos de pagamento, para assistir online ou baixar em diversos dispositivos pra assistir quando stiver offline.
+É um serviço  de streaming por assinatura que oferece uma vasta biblioteca de filmes, séries, documentários e animações, incluindo conteúdos originais, com diferentes planos de pagamento, para assistir online ou baixar em diversos dispositivos pra assistir quando estiver offline.
 
 ### 1.2 Como funciona
 
