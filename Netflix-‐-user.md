@@ -92,43 +92,233 @@ No app, procure o ícone de **Download** (seta para baixo) no título desejado.
 # 5. Gerenciamento de Perfis
 
 ### 5.1 Criando perfis individuais
-1. Acesse **Gerenciar Perfis**.
-2. Selecione **Adicionar perfil**.
-3. Escolha o nome e defina se é um perfil **Infantil**.
+**1.**  Acesse a seção Gerenciar perfis no seu aparelho:
 
-![Criar perfil](https://raw.githubusercontent.com/amndfreitas/writing/main/tela%20criar%20perfil.png)
+- Na TV ou aparelho de streaming: acesse a tela de seleção de perfil e escolha Adicionar perfil+.
+
+- No navegador: acesse a página Gerenciar perfis
+
+- No iPhone, iPad ou celular/tablet Android:
+
+     I - Abra o aplicativo Netflix.
+
+     II - No canto inferior direito, toque em Minha Netflix.
+
+     III - No canto superior direito, toque no ícone Menu.
+
+     IV - Toque em Gerenciar perfis.
+
+**2.** Selecione Adicionar perfil.
+
+**3.** Escolha o nome do perfil.
+
+**4.** Para usar a experiência Netflix Infantil, selecione Infantil.
+
+**5.** Selecione Continuar ou Salvar. O novo perfil vai aparecer na lista de perfis da sua conta.
+
+> Observação: alguns recursos de perfis não estão disponíveis em perfis Infantis.
+
+![Criar perfil](https://github.com/amndfreitas/writing/blob/main/tela%20criar%20perfil.png)
+
 
 ### 5.2 Controle parental (Netflix Kids)
-Para definir classificações etárias:
-1. Acesse a página **Conta** no navegador.
-2. Vá em **Perfis e Controle Parental**.
-3. Altere a **Classificação Etária** e salve.
+Para escolher os tipos de séries, filmes e jogos que as crianças podem curtir na Netflix, você pode gerenciar os perfis individualmente ou criar um perfil com a experiência Netflix Infantil.
+Quando você escolhe uma classificação etária para um perfil, ele só exibe séries, filmes e jogos que estejam dentro dela. Também é possível bloquear filmes ou séries específicos em perfis individuais.
+Como definir a classificação etária para um perfil:
+
+Observação: alterações na Classificação etária de um perfil infantil devem ser feitas em um navegador.
+1. Em um **navegador**, acesse a página ```Conta```.
+
+2. Selecione ```Perfis```.
+
+3. Selecione ```Ajustar controles parentais``` e escolha um perfil.
+
+4. Confirme sua identidade digitando um código enviado para seu email ou telefone, ou inserindo a senha da sua conta Netflix.
+
+5. Defina a classificação etária desejada.
+
+6. Escolha Salvar.
+
+> Observação: as configurações de classificação etária aplicáveis aos jogos são as mesmas definidas para filmes e séries.
+
+Os perfis com classificação etária definida só mostram títulos que correspondem à configuração selecionada.
+
+![Controle parental](https://github.com/amndfreitas/writing/blob/main/tela%20controle%20parental.png)
+
 
 ---
 
 ## Detalhes por Aparelho
 
 ### Amazon Fire TV
-1. Na tela inicial, selecione **Buscar**.
-2. Digite "Netflix", baixe e instale o app.
+Para conectar uma Amazon Fire TV à sua conta Netflix, comece na tela inicial.
+
+1. Na tela principal, selecione **Buscar**.
+
+2. Digite "Netflix" e, em seguida, selecione Netflix.
+
+3. Selecione Grátis ou Download.
+
+4. Quando o download terminar, selecione Abrir e siga as instruções na tela.
+
+
+---
+[↑ Voltar ao Índice](#índice)
+
+---
+
 
 ### Apple TV
-Disponível na Apple TV HD (4ª geração) e superiores via App Store.
+Para conectar a Apple TV à sua conta Netflix, vá para a tela inicial e siga as instruções abaixo.
+
+**Instale o aplicativo Netflix**
+
+1. Na tela inicial, localize e selecione a App Store.
+
+2. Na App Store, pesquise por Netflix para encontrar o aplicativo e toque em Obter para iniciar a instalação.
+
+> Observação:a Netflix está disponível na Apple TV HD (4ª geração) e versões mais recentes.
+
+3. Após a instalação, o aplicativo Netflix será exibido na tela inicial.
+
+**Entre na Netflix**
+
+1. Abra o aplicativo Netflix.
+
+2. Escolha Entrar para usar uma conta existente da Netflix.
+
+> Observação:se você ainda não é assinante, inicie sua assinatura em Netflix.com usando um navegador para desktop ou aparelhos móveis.
+
+3. Depois de escolher Acessar, digite o e-mail e a senha da Netflix.
+
+
+---
+[↑ Voltar ao Índice](#índice)
+
+---
+
 
 ### Chromecast
-Acesse via Google TV ou transmita do seu celular através do ícone de "Cast".
+Para conectar o Chromecast com Google TV à sua conta Netflix, acesse a tela inicial e siga as instruções abaixo.
+
+1. Na tela inicial, selecione **Netflix**.
+
+2. Selecione **Acesso do assinante**.
+
+  * Se você ainda não é assinante, [inicie sua assinatura](https://netflix.com/).
+
+3. Informe o email e a senha da Netflix.
+
+4. Selecione **Continuar**.
+
+O aparelho agora está conectado à sua conta Netflix.
+
+
+---
+[↑ Voltar ao Índice](#índice)
+
+---
+
 
 ### LG
-Selecione o app na tela inicial (Home). Se não encontrar, baixe na LG Content Store.
+Para conectar uma TV, aparelho de Blu-ray, aparelho de transmissão online ou sistema de home theater LG à sua conta Netflix, vá para a tela Início e selecione a opção abaixo que melhor descreve seu aparelho.
+
+1. Selecione Netflix na tela inicial.
+
+2. Selecione Entrar.
+
+  * Se **Entrar** não aparecer, selecione **Sim** na tela **Você é assinante da Netflix?** .
+
+  * Se você ainda não é assinante, inicie sua assinatura.
+
+3. Informe o email e senha da Netflix e selecione **Entrar**.
+
+O aparelho agora está conectado à sua conta Netflix.
+
+
+---
+[↑ Voltar ao Índice](#índice)
+
+---
+
 
 ### Philips
-Use as setas do controle: **Cima, cima, baixo, baixo, esquerda, direita, esquerda, direita, cima, cima, cima, cima** para acessar o menu de serviço caso precise desativar a conta.
+Para conectar uma TV, aparelho de Blu-ray, ou sistema de home theater Philips à sua conta Netflix, vá para a tela Início.
+1. Selecione **Netflix**.
+
+1. Selecione **Entrar**.
+
+  *Se a opção Entrar não aparecer, selecione **Sim** na tela **Você é assinante da Netflix?** .
+
+  *Se você ainda não é assinante, inicie sua assinatura.
+
+3. Informe o email e senha da Netflix e selecione **Entrar**.
+
+O aparelho agora está conectado à sua conta Netflix.
+
+Para reiniciar ou acessar sua conta com um email diferente em algum momento durante este processo, insira a seguinte sequência usando as setas direcionais no controle:
+
+  *Cima, cima, baixo, baixo, esquerda, direita, esquerda, direita, cima, cima, cima, cima
+
+Selecione **Sair**, **Reiniciar* ou **Desativar**.
+
+
+---
+[↑ Voltar ao Índice](#índice)
+
+---
+
 
 ### Roku TV
-Acesse a **Loja de Canais**, pesquise por Netflix e selecione **Adicionar canal**.
+Para assistir a séries e filmes da Netflix em uma Roku, primeiro [crie uma conta Roku](https://my.roku.com/signup). Depois de criar essa conta, siga as instruções abaixo:
+
+1. Se não houver um canal Netflix:
+
+  *Acesse **Loja de Canais** e depois **Filmes e TV**.
+
+  *Selecione **Netflix**, **Adicionar canal** e depois **vá para o canal**. (Para obter mais ajuda, acesse o suporte da Roku.)
+
+2. Selecione Sim na tela **Você é assinante da Netflix?** .
+
+  *Se você não é assinante, siga as instruções ou inicie sua assinatura online.
+
+Seu Roku está conectado à sua conta Netflix.
+
+
+---
+[↑ Voltar ao Índice](#índice)
+
+---
+
 
 ### Samsung
-Disponível no Smart Hub. Use a mesma sequência de setas da Philips para resetar o app se necessário.
+Para conectar uma TV, projetor, aparelho de Blu-ray ou sistema de home theater Samsung à sua conta Netflix, vá para a tela inicial
+
+1. Selecione **Netflix** na tela de **Início**.
+
+2. Selecione **Entrar**.
+
+Se Entrar não aparecer, selecione **Sim** na tela **Você é assinante da Netflix?** .
+
+Se você ainda não é assinante, crie uma conta.
+
+3. Informe o email e a senha da Netflix.
+
+4. Selecione Entrar.
+
+O aparelho agora está conectado à sua conta Netflix.
+
+Para reiniciar ou acessar sua conta com um email diferente em algum momento durante este processo, insira a seguinte sequência usando as setas direcionais no controle:
+
+  1. **Cima, cima, baixo, baixo, esquerda, direita, esquerda, direita, cima, cima, cima, cima**
+
+  2. Selecione **Sair**, **Reiniciar** ou **Desativar**.
+
+---
+[↑ Voltar ao Índice](#índice)
+
+---
+
 
 ### Celular ou tablet Android
 É possível obter o aplicativo Netflix no seu celular ou tablet **Android**, aparelhos **Samsung Galaxy** ou tablets **Amazon Fire** acessando a loja de aplicativos do seu dispositivo.
