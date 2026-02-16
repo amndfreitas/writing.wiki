@@ -81,7 +81,7 @@ Acesse netflix.com (ou baixe o app), insira seu e-mail e crie uma senha. Escolha
 ### 2.2 Escolhendo o plano ideal
 
 Para escolher o plano ideal da Netflix, considere o número de pessoas assistindo simultaneamente, a qualidade de imagem desejada (HD ou 4K) e se aceita anúncios. O plano Padrão com Anúncios é o mais econômico, o Padrão oferece bom custo-benefício (1080p), e o Premium é ideal para 4K e famílias. 
-Principais Planos Netflix
+![Escolher planos](https://github.com/amndfreitas/writing/blob/main/tela%20escolher%20planos.png)
 
 ---
 # 3. Explorando Conteúdos
