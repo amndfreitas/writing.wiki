@@ -48,6 +48,7 @@ Acesse pelo navegador ou app para Windows. Veja os [Requisitos de sistema](#requ
 
 ### 2.1 Como criar sua conta 
 Acesse netflix.com (ou baixe o app), insira seu e-mail e crie uma senha. Escolha um dos planos (Básico, Padrão ou Premium), defina a forma de pagamento (cartão de crédito/débito ou cartão pré-pago) e confirme para iniciar sua assinatura, permitindo assistir imediatamente em diversos dispositivos.
+
 ![Criar conta](https://github.com/amndfreitas/writing/blob/main/tela%20criar%20conta%20(1).png)
 
 
