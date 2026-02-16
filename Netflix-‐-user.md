@@ -1,3 +1,4 @@
+![Logo](https://github.com/amndfreitas/writing/blob/main/netflix-logo-1-1-removebg-preview.png)
 # Índice
 1. [Introdução à Netflix](#1-introducao-a-netflix)
 2. [Primeiros Passos](#2-primeiros-passos)
@@ -7,7 +8,6 @@
 
 
 ---
-![Logo](https://github.com/amndfreitas/writing/blob/main/netflix-logo-1-1-removebg-preview.png)
 
 
 # 1. Introdução à Netflix
